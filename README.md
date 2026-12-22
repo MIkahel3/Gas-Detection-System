@@ -1,4 +1,11 @@
 # Gas Detection System
+[TinkerCad Simulation](https://www.tinkercad.com/things/dFGzqDs4dR1-gas-detection-system/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall)
+
+![Simulation](images/Captură%20de%20ecran%202026-12-22%20175346.png)
+
+>This project was designed and tested exclusively on TinkerCad Circuits.
+
+>In the virtual simulation, the sensor always detects a gas which cannot be removed.
 
 ## Project Description
  This project uses an **Arduino Uno** having connected a **MQ-2** Gas Sensor, that will measure the electrical properties of the air arround it, thus determinating the present level of gasses.
