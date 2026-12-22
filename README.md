@@ -15,7 +15,7 @@
  - MQ-2 Gas Sensor
  - Red LED
  - Piezo
- - 200 Ohm Resistor
+ - 220 Ohm Resistor
  - 10 kOhm Resistor
 
 ## Connections
